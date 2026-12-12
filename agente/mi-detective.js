@@ -38,7 +38,7 @@ En "razon" escribe siempre: quiénes quedan, a quién descartaste y por qué com
   // 0.01 para acusar y tu agente tiene 10 pasos (en el último solo puede acusar).
   // La pista más cara cuesta 0.02: con maxPorCompra menor, nunca la comprará.
   presupuesto: 0.04,
-  maxPorCompra: 0.02,
+  maxPorCompra: 0.0055,
   estrategia: `PLAN
 1) Compra las pistas baratas en este orden, una por paso:
    GET /pista/1 (0.001), GET /pista/4 (0.0011), GET /pista/2 (0.002), GET /pista/3 (0.003).
@@ -61,4 +61,5 @@ FALLAS
 - Si fallas la primera acusación, ese sospechoso queda DESCARTADO. Si aún hay dos POSIBLES
   y te alcanza para comprar algo y todavía acusar (0.01), compra lo más barato que los separe.
   Si no, acusa al siguiente con más pruebas.
-- Desde el paso 8, si tienes un PRINCIPAL, acusa. En el paso 10 solo se puede acusar.;
+- Desde el paso 8, si tienes un PRINCIPAL, acusa. En el paso 10 solo se puede acusar.`,
+};
