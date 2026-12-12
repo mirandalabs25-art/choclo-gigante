@@ -40,7 +40,7 @@ Paso 5 · comprar GET /interrogar/timpu: Descartamos a chiriuchu y api; Timpu ti
 
 Paso 6 · comprar GET /interrogar/kapchi: chiriuchu y api descartados, solo lechon y kapchi tienen llave; interrogación de kapchi para confirmar alibi
 
-Acusé a kapchi: pnpm caso:cerrar
+Acusé a kapchi: tiene llave del candado y mintió: dijo que vio la novela completa, pero a las 10:15 hubo un apagón de 20 minutos en la cuadra. Timpu tiene coartada pagada en USDC (memo timpu-reunion) y Chiriuchu y Api no tienen llave.
 
 ---
 _Generado con `pnpm caso:cerrar`. Caso: El Caso del Choclo Gigante · Stellar AI Lab - Cusco · red: Stellar testnet._

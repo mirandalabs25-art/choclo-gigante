@@ -1,3 +1,10 @@
+// ─── POR QUÉ AHORRA (premio Detective eficiente) ──────────────────────────
+// Resolví en el intento 1 gastando 0.0277 USDC (0.0177 en información + 0.01 al acusar).
+// 1) Primero las 4 pistas baratas (0.0071 en total), empezando por candado y granos.
+// 2) La pista 1 descartó de entrada a los 2 sospechosos sin llave.
+// 3) Solo 2 interrogatorios para contrastar coartadas con las pistas.
+// 4) No compré "El soplo" (0.02): maxPorCompra 0.0055 lo deja fuera.
+// 5) Nunca más de 0.02 en compras: así siempre quedaban 2 acusaciones.
 // ═══════════════════════════════════════════════════════════════════════════
 //  🕵️  TU DETECTIVE
 //  Este es el ÚNICO archivo que editas. Completa los 3 TODO y haz el commit 1
